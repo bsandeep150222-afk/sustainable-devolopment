@@ -1,0 +1,137 @@
+.center {
+  text-align: center;
+}
+body {
+  background-color: #fff5ee;
+  font-family: "Poppins", sans-serif;
+  margin: 10px;
+  padding: 12px;
+}
+.container nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+}
+nav a {
+  text-decoration: none;
+  color: black;
+  display: inline-block;
+  margin: 0 20px;
+}
+nav ul a:hover {
+  color: green;
+}
+.logo img {
+  height: 100px;
+  width: 100px;
+  border-radius: 30px;
+}
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 20px;
+}
+.slider-holder {
+  width: 800px;
+  height: 400px;
+  background-color: yellow;
+  overflow: hidden;
+  margin: 0 auto;
+}
+.image-holder {
+  width: 2400px;
+  height: 400px;
+  clear: both;
+  position: relative;
+  transition: left 1s;
+}
+.slider-image {
+  width: 800px;
+  height: 400px;
+  float: left;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+.button-holder {
+  position: relative;
+  top: -20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.slider-change {
+  display: inline-block;
+  height: 10px;
+  width: 10px;
+  background-color: brown;
+  border-radius: 30px;
+  margin: 0 3px;
+}
+#slider-image-1:target ~ .image-holder {
+  left: 0px;
+}
+#slider-image-2:target ~ .image-holder {
+  left: -800px;
+}
+#slider-image-3:target ~ .image-holder {
+  left: -1600px;
+}
+.box {
+  border: 2px orange dashed;
+  background: #ffe5b4;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 15px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid green;
+  border-radius: 3px;
+}
+table,
+td,
+th {
+  border: 2px solid green;
+}
+th {
+  text-align: center;
+  background: #ade281;
+}
+td {
+  background: lightblue;
+  padding: 16px;
+}
+#content img {
+  width: 100%;
+  height: 400px;
+}
+#goalsDetail .text,
+.row {
+  margin: 10px;
+  padding: 10px;
+}
+#goalsDetail .column {
+  float: left;
+  width: 17.5%;
+  margin: 5px;
+  padding: 10px;
+  background: white;
+  height: 445px;
+}
+#goalsDetail .content {
+  background: white;
+  padding: 10px;
+}
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+.banner img {
+  border: 2px dashed black;
+}
